@@ -3,6 +3,18 @@ import { motion } from 'framer-motion';
 export default function Skills() {
   const skillCategories = [
     {
+      title: 'Digital Imaging',
+      skills: ['Adobe Photoshop', 'Image Editing', 'Blender', '3D Modelling', 'Visual Consistency'],
+      color: 'from-slate-500/20 to-gray-500/20',
+      accentColor: 'text-white',
+    },
+    {
+      title: 'AI & Annotation',
+      skills: ['AI Data Annotation', 'Guideline-based Labelling', 'Quality Review', 'Generative AI', 'OpenTrain AI'],
+      color: 'from-slate-500/20 to-gray-500/20',
+      accentColor: 'text-white',
+    },
+    {
       title: 'Frontend',
       skills: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Vite', 'Tailwind CSS'],
       color: 'from-blue-500/20 to-cyan-500/20',
@@ -22,7 +34,7 @@ export default function Skills() {
     },
     {
       title: 'Deployment & DevOps',
-      skills: ['Vercel', 'Environment Configuration', 'Git', 'GitHub', 'Production Debugging','Railway'],
+      skills: ['Vercel', 'Environment Configuration', 'Git', 'GitHub', 'Production Debugging', 'Railway'],
       color: 'from-orange-500/20 to-red-500/20',
       accentColor: 'text-white',
     },

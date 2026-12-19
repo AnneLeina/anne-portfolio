@@ -32,7 +32,7 @@ export default function Footer() {
           </div>
 
           <p className="text-slate-500 text-sm max-w-md mx-auto">
-            Healthcare Technology • Nonprofit Innovation • Community Impact
+            Healthcare Technology • Nonprofit Innovation • Community Impact • Digital Imaging
           </p>
 
           <div className="pt-4 border-t border-slate-800/50">

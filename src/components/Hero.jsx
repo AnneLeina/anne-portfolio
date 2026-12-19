@@ -56,17 +56,22 @@ const Hero = () => {
 
             {/* Desktop Menu */}
             <div className="hidden md:flex items-center space-x-1 gap-8">
-              {["about", "projects", "skills", "services", "contact"].map(
-                (item) => (
-                  <button
-                    key={item}
-                    onClick={() => scrollToSection(item)}
-                    className="text-gray-300 hover:text-white transition font-medium capitalize text-sm"
-                  >
-                    {item}
-                  </button>
-                ),
-              )}
+              {[
+                "imaging",
+                "about",
+                "projects",
+                "skills",
+                "services",
+                "contact",
+              ].map((item) => (
+                <button
+                  key={item}
+                  onClick={() => scrollToSection(item)}
+                  className="text-gray-300 hover:text-white transition font-medium capitalize text-sm"
+                >
+                  {item}
+                </button>
+              ))}
 
               {/* CV Download Button */}
               <button
@@ -92,17 +97,22 @@ const Hero = () => {
           {/* Mobile Menu */}
           {isOpen && (
             <div className="md:hidden pb-4 space-y-2">
-              {["about", "projects", "skills", "services", "contact"].map(
-                (item) => (
-                  <button
-                    key={item}
-                    onClick={() => scrollToSection(item)}
-                    className="block w-full text-left px-3 py-2 text-gray-300 hover:text-white hover:bg-gray-800/50 rounded-lg transition capitalize text-sm"
-                  >
-                    {item}
-                  </button>
-                ),
-              )}
+              {[
+                "imaging",
+                "about",
+                "projects",
+                "skills",
+                "services",
+                "contact",
+              ].map((item) => (
+                <button
+                  key={item}
+                  onClick={() => scrollToSection(item)}
+                  className="block w-full text-left px-3 py-2 text-gray-300 hover:text-white hover:bg-gray-800/50 rounded-lg transition capitalize text-sm"
+                >
+                  {item}
+                </button>
+              ))}
               <button
                 onClick={() => {
                   downloadCV();
@@ -131,7 +141,7 @@ const Hero = () => {
               <div className="flex items-center gap-4">
                 <img
                   src="/Leina.jpeg"
-                  alt="Anne Leina, Software Engineer"
+                  alt="Anne Leina, Software Engineer and Digital Imaging specialist"
                   width="112"
                   height="112"
                   loading="eager"
@@ -159,6 +169,10 @@ const Hero = () => {
                 <p className="text-base text-gray-300 max-w-lg leading-relaxed mb-6">
                   Building scalable systems for healthcare and nonprofit
                   organizations
+                </p>
+                <p className="text-base text-gray-300 max-w-lg leading-relaxed mb-6">
+                  Also working in digital imaging: Photoshop editing, Blender 3D
+                  and AI data annotation.
                 </p>
 
                 {/* Quote */}
@@ -189,6 +203,12 @@ const Hero = () => {
                   Get in Touch
                 </button>
               </div>
+              <button
+                onClick={() => scrollToSection("imaging")}
+                className="px-6 py-3 border-2 border-white text-white hover:bg-white/10 font-bold rounded-lg transition"
+              >
+                Digital Imaging
+              </button>
 
               {/* Stats */}
               <div className="grid grid-cols-3 gap-6 pt-6 border-t border-gray-700/50">
@@ -223,14 +243,18 @@ const Hero = () => {
                   tech={["React", "Express", "JWT", "UI/UX"]}
                 />
               </div>
-
+              <ProjectCard
+                title="Digital Imaging & AI Annotation"
+                description="Photoshop editing, Blender 3D work and guideline-based data annotation"
+                tech={["Photoshop", "Blender", "Annotation", "QA"]}
+              />
               {/* Tech Stack - 2 Column Grid with Uniform White */}
               <div className="bg-gray-900/30 border border-gray-700/50 rounded-2xl p-4">
                 <p className="text-gray-300 text-sm font-semibold mb-4">
                   TECH STACK
                 </p>
                 <div className="grid grid-cols-2 gap-2">
-                  {["React", "Node.js", "MySQL", "Git", "Docker", "AWS"].map(
+                  {["React", "Node.js", "MySQL", "Git", "Docker", "AWS", "Photoshop", "Blender"].map(
                     (tech, i) => (
                       <div
                         key={i}
